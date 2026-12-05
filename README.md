@@ -88,12 +88,19 @@ Java Developer | Full Stack Developer | B.Tech IT Student
 </p>
 
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SUTHAN-SV&show_icons=true&theme=tokyonight" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=SUTHAN-SV&show_icons=true&theme=tokyonight"
+    alt="Suthan's GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SUTHAN-SV&layout=compact&theme=tokyonight"
+    alt="Suthan's Most Used Languages"
+    height="180"
+  />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUTHAN-SV&layout=compact&theme=tokyonight" />
-</p>
