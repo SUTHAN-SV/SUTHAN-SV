@@ -1,106 +1,197 @@
 
-<h1 align="center">Hi 👋, I'm Suthan S V</h1>
-
-<h3 align="center">
-Java Developer | Full Stack Developer | B.Tech IT Student
-</h3>
-
+<!-- PREMIUM HEADER -->
 <p align="center">
-  Passionate about building real-world applications,
-  solving problems with Data Structures & Algorithms,
-  and exploring AI/ML technologies.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=SUTHAN%20SV&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Innovator%20%7C%20Problem%20Solver&descAlignY=58&descSize=16" width="100%"/>
+</p>
+
+<!-- TYPING ANIMATION -->
+<p align="center">
+  <a href="https://github.com/SUTHAN-SV">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Passionate+Problem+Solver;Building+Real-World+Software;Always+Learning+New+Technologies" alt="Typing SVG"/>
+  </a>
+</p>
+
+<!-- PROFILE BADGES -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sakthimurugan-24&label=Profile%20Views&color=2563eb&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/sakthimurugan-24?style=for-the-badge&color=2563eb&logo=github"/>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech Information Technology Student
-- 💻 Interested in Java Development and Full Stack Engineering
-- 🌱 Currently strengthening DSA and problem-solving skills
-- 🚀 Building real-world software applications
-- 🤖 Interested in AI, Machine Learning and intelligent systems
-- 🎯 Aspiring Software Engineer
+- 🎓 Information Technology Student
+- 💻 Passionate about Full Stack Development
+- 🌱 Currently learning Data Structures, Algorithms and System Design
+- ⚙️ Interested in Java, Spring Boot and scalable backend systems
+- 🚀 Building software that solves real-world problems
+- 🧠 Exploring Artificial Intelligence and Cloud Computing
+- 🎯 Goal: Become a skilled Software Engineer
 
-### 🛠️ Technical Skills
+---
 
-**Languages**
-- Java
-- C++
-- JavaScript
-- SQL
-- Spring Boot
+## ⚡ Technology Stack
 
-**Frontend**
-- HTML
-- CSS
-- React.js
+### Programming Languages
 
-**Backend**
-- Java
-- Spring Boot
-- JDBC
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,js"/>
+</p>
 
-**Database**
-- MySQL
-- MongoDB
+### Frontend Development
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Eclipse
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux"/>
+</p>
 
-### 🚀 Featured Projects
+### Backend Development
 
-**1. Land Record Mutation and Fraud Anomaly Detection**
-- Full-stack land mutation management platform.
-- JWT authentication and role-based access.
-- ML-based anomaly detection using Isolation Forest.
-- Tech: React.js, Java, Spring Boot.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,flask"/>
+</p>
 
-**2. Multi-Drone Management Dispatch System**
-- Fleet scheduling and dispatch management.
-- A* pathfinding and Q-Learning algorithms.
-- Tech: React, Java, MySQL, MongoDB.
+### Databases
 
-**3. Hospital Management System**
-- Appointment and test booking management.
-- Patient records and automated billing.
-- Tech: Java, JDBC, MySQL.
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+</p>
 
-### 💡 Problem Solving
+### Tools & Technologies
 
-- Practising Data Structures and Algorithms.
-- Focused on Java-based problem solving.
-- Improving logical thinking and coding efficiency.
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,eclipse,maven"/>
+</p>
 
-### 🌐 Connect With Me
+---
 
-- LinkedIn: https://www.linkedin.com/in/suthan-s-v-85217430a/
-- GitHub: https://github.com/SUTHAN-SV
-- LeetCode: https://leetcode.com/u/SUTHANSV/
+## 🚀 Featured Projects
+
+### 🖥️ ScreenRelay
+
+A software engineering project focused on screen relay functionality.
+
+- Real-world problem-solving approach
+- Software development and testing
+- Currently undergoing final verification
+
+
+### 🍽️ AI-Based Food Waste Prediction and Redistribution Platform
+
+An AI-driven platform designed to predict food waste and facilitate the redistribution of surplus food to reduce wastage and address food insecurity.
+
+**Project Objectives:**
+
+- Predict potential food waste using Artificial Intelligence.
+- Support efficient redistribution of surplus food.
+- Promote sustainable food resource management.
+- Reduce food wastage through data-driven decision-making.
+- Address real-world social and environmental challenges.
+
+**Domain:** Artificial Intelligence | Sustainability | Social Impact
+
+**Team:** 2 Members
+
+
+
+### 🛡️ DeepShield AI — Deepfake Detection Platform
+
+A full-stack media verification prototype designed to identify potentially manipulated digital media and promote digital trust and online safety.
+
+**Key Features:**
+
+- Media file upload and analysis workflow
+- Deepfake risk classification
+- Confidence score visualization
+- Secure JWT-based authentication
+- User-specific analysis history
+- MongoDB-based report management
+- Interactive analytics interface
+
+**Technology Stack:**
+
+React.js | Node.js | Express.js | MongoDB | Tailwind CSS | JWT | REST API
+
+**Status:** Prototype — AI model integration pending.
+
+
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SUTHAN-SV&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SUTHAN-SV&theme=tokyonight" alt="Profile Details"/>
+</p>
+
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SUTHAN-SV&theme=tokyonight&hide_border=true"/>
+</p>
+
+
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/sakthimurugan_24_/">
+    <img src="https://leetcard.jacoblin.cool/sakthimurugan_24_?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
+  </a>
+</p>
+
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakthimurugan-24&theme=tokyonight" alt="GitHub Contribution Activity"/>
+</p>
+
+---
+
+## 🎯 Currently Focusing On
+
+```java
+public class Developer {
+    String name = "Sakthimurugan A";
+
+    String[] currentFocus = {
+        "Data Structures and Algorithms",
+        "Full Stack Development",
+        "System Design",
+        "Cloud Computing",
+        "Real-World Software Projects"
+    };
+
+    String motto = "Build. Learn. Improve. Repeat.";
+}
+```
+
+---
+
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/a-sakthi-murugan-569508331/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/sakthimurugan_24_/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://github.com/sakthimurugan-24">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <b>Building. Learning. Improving. 🚀</b>
+  <b>Turning ideas into software, one commit at a time.</b>
 </p>
-
-
-
-### 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=SUTHAN-SV&show_icons=true&theme=tokyonight"
-    alt="Suthan's GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SUTHAN-SV&layout=compact&theme=tokyonight"
-    alt="Suthan's Most Used Languages"
-    height="180"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=120&section=footer" width="100%"/>
 </p>
-
