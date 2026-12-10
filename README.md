@@ -202,29 +202,29 @@ A Java-based hospital management application designed to simplify appointment bo
 
 ---
 
+
 ## 🎯 Currently Focusing On
 
-```java
-public class Developer {
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Data%20Structures%20%26%20Algorithms-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/02-Java%20Development-orange?style=for-the-badge"/>
+</p>
 
-    String name = "Suthan S V";
+<p align="center">
+  <img src="https://img.shields.io/badge/03-Spring%20Boot-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/04-Full%20Stack%20Development-blueviolet?style=for-the-badge"/>
+</p>
 
-    String[] currentFocus = {
-        "Data Structures and Algorithms",
-        "Java and Advanced Java",
-        "Spring Boot Development",
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Problem Solving"
-    };
+<p align="center">
+  <img src="https://img.shields.io/badge/05-Artificial%20Intelligence-red?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/06-Problem%20Solving-yellow?style=for-the-badge"/>
+</p>
 
-    String careerGoal = "Software Engineer";
-
-    String motto = "Build. Learn. Improve. Repeat.";
-}
-```
-
----
+<p align="center">
+  <b>🎯 Career Goal: Software Engineer</b>
+  <br/>
+  <i>"Build. Learn. Improve. Repeat."</i>
+</p>
 
 ## 🤝 Connect With Me
 
