@@ -165,14 +165,18 @@ A Java-based hospital management application designed to simplify appointment bo
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SUTHAN-SV&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUTHAN-SV&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/SUTHAN-SV">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=SUTHAN-SV&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  </a>
+  <a href="https://github.com/SUTHAN-SV">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=SUTHAN-SV&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  </a>
 </p>
 
----
 
 ## 🔥 GitHub Contribution Streak
 
